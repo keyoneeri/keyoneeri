@@ -1,0 +1,10 @@
+{
+  "name": "keyoneeri",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A profile page with a dungeon under it.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
