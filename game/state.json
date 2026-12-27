@@ -1,13 +1,13 @@
 {
  "version": 1,
- "seed": 2475397356,
+ "seed": 11995873,
  "run": 1,
- "turn": 1,
+ "turn": 2,
  "depth": 1,
  "over": null,
  "hero": {
   "x": 11,
-  "y": 3,
+  "y": 2,
   "hp": 14,
   "max": 14,
   "power": 2,
@@ -93,11 +93,15 @@
   {
    "who": "keyoneeri",
    "text": "walked north."
+  },
+  {
+   "who": "keyoneeri",
+   "text": "walked north."
   }
  ],
  "scores": {
   "keyoneeri": {
-   "moves": 1,
+   "moves": 2,
    "kills": 0,
    "floors": 0,
    "books": 0

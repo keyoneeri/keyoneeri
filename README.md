@@ -9,11 +9,11 @@ There is a black notebook at the bottom of this page, four floors down. Everyone
 **Click an arrow, then press Create on the page that opens.** The hero moves for everyone, and this map redraws in about half a minute.
 
 <!-- descent:start -->
-<img src="game/map-1-1.svg" width="100%" alt="Dungeon map. Floor 1 of 4. The hero has 14 of 14 health and 1 apples. In sight: a lamp moth to the east, an apple to the east, stairs down to the east.">
+<img src="game/map-1-2.svg" width="100%" alt="Dungeon map. Floor 1 of 4. The hero has 14 of 14 health and 1 apples. In sight: a lamp moth to the south-east, an apple to the south-east, stairs down to the south-east.">
 
 <table align="center">
-  <tr><td></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20north&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/north.svg" width="73.60000000000001" alt="Go north"></a></td><td></td></tr>
-  <tr><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20west&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/west.svg" width="73.60000000000001" alt="Go west"></a></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20south&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/south.svg" width="73.60000000000001" alt="Go south"></a></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20east&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/east.svg" width="73.60000000000001" alt="Go east"></a></td></tr>
+  <tr><td></td><td><img src="game/ui/wall.svg" width="73.60000000000001" alt="A wall to the north"></td><td></td></tr>
+  <tr><td><img src="game/ui/wall.svg" width="73.60000000000001" alt="A wall to the west"></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20south&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/south.svg" width="73.60000000000001" alt="Go south"></a></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20east&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/east.svg" width="73.60000000000001" alt="Go east"></a></td></tr>
 </table>
 
 <p align="center">
@@ -23,10 +23,11 @@ There is a black notebook at the bottom of this page, four floors down. Everyone
 **Lately**
 
 - [keyoneeri](https://github.com/keyoneeri) walked north.
+- [keyoneeri](https://github.com/keyoneeri) walked north.
 
 | Who came down | Moves | Defeated | Notebooks |
 | --- | --: | --: | --: |
-| [keyoneeri](https://github.com/keyoneeri) | 1 | 0 | 0 |
+| [keyoneeri](https://github.com/keyoneeri) | 2 | 0 | 0 |
 
 <!-- descent:end -->
 
