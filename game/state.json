@@ -1,20 +1,20 @@
 {
  "version": 1,
- "seed": 1843561686,
+ "seed": 3675127499,
  "run": 1,
- "turn": 3,
+ "turn": 4,
  "depth": 1,
  "over": null,
  "hero": {
   "x": 12,
-  "y": 2,
-  "hp": 14,
+  "y": 3,
+  "hp": 10,
   "max": 14,
   "power": 2,
   "guard": 0,
   "level": 1,
   "xp": 0,
-  "apples": 1,
+  "apples": 2,
   "facing": "east"
  },
  "map": [
@@ -48,11 +48,6 @@
   "000000000000000000000"
  ],
  "things": [
-  {
-   "kind": "apple",
-   "x": 12,
-   "y": 3
-  },
   {
    "kind": "apple",
    "x": 11,
@@ -92,6 +87,10 @@
  "log": [
   {
    "who": "keyoneeri",
+   "text": "picked up a red apple, and a lamp moth hit back for 4."
+  },
+  {
+   "who": "keyoneeri",
    "text": "walked east."
   },
   {
@@ -105,7 +104,7 @@
  ],
  "scores": {
   "keyoneeri": {
-   "moves": 3,
+   "moves": 4,
    "kills": 0,
    "floors": 0,
    "books": 0
