@@ -9,7 +9,7 @@ There is a black notebook at the bottom of this page, four floors down. Everyone
 **Click an arrow, then press Create on the page that opens.** The hero moves for everyone, and this map redraws in about half a minute.
 
 <!-- descent:start -->
-<img src="game/map-1-0.svg" width="100%" alt="Dungeon map. Floor 1 of 4. The hero has 14 of 14 health and 1 apples. Nothing else is in sight.">
+<img src="game/map-1-1.svg" width="100%" alt="Dungeon map. Floor 1 of 4. The hero has 14 of 14 health and 1 apples. In sight: a lamp moth to the east, an apple to the east, stairs down to the east.">
 
 <table align="center">
   <tr><td></td><td><a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20north&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/north.svg" width="73.60000000000001" alt="Go north"></a></td><td></td></tr>
@@ -19,6 +19,14 @@ There is a black notebook at the bottom of this page, four floors down. Everyone
 <p align="center">
   <a href="https://github.com/keyoneeri/keyoneeri/issues/new?title=descent%3A%20wait&body=Press%20Create%20and%20the%20hero%20moves%2C%20for%20everyone%2C%20in%20about%20half%20a%20minute.%20You%20can%20leave%20this%20text%20as%20it%20is."><img src="game/ui/wait.svg" width="80" alt="Wait"></a>
 </p>
+
+**Lately**
+
+- [keyoneeri](https://github.com/keyoneeri) walked north.
+
+| Who came down | Moves | Defeated | Notebooks |
+| --- | --: | --: | --: |
+| [keyoneeri](https://github.com/keyoneeri) | 1 | 0 | 0 |
 
 <!-- descent:end -->
 
