@@ -1,0 +1,27 @@
+name: descent
+
+on:
+  issues:
+    types: [opened]
+
+# Only what a move needs: save the new map, and answer the issue.
+permissions:
+  contents: write
+  issues: write
+
+# One move at a time.
+concurrency:
+  group: descent
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'descent:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Play every waiting move
+        run: node game/turn.js
+        env:
+          GH_TOKEN: ${{ github.token }}
